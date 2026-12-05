@@ -1,0 +1,1289 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kerala Mega Jackpot – Government of Kerala – Official Portal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --govt-green: #14532d;
+      --govt-green-dark: #0f3f22;
+      --govt-green-mid: #1b4332;
+      --accent-red: #d90429;
+      --bg-page: #f3f6f4;
+      --card-bg: #ffffff;
+      --text-dark: #111827;
+      --text-muted: #4b5563;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: var(--bg-page);
+      color: var(--text-dark);
+      padding-bottom: 92px;
+      overflow-x: hidden;
+    }
+
+    /* Govt Top Bar */
+    .govt-top-bar {
+      background: #0b2e19;
+      color: #e5e7eb;
+      font-size: 12px;
+      padding: 6px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .top-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    /* Main Header */
+    header {
+      background: #ffffff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 3px solid var(--govt-green);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .menu-icon {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    .menu-icon span {
+      width: 22px;
+      height: 2.5px;
+      background: var(--govt-green-mid);
+      border-radius: 2px;
+    }
+
+    .govt-emblem-img {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    .site-title {
+      font-size: 19px;
+      font-weight: 900;
+      color: var(--govt-green-mid);
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+    }
+
+    .site-subtitle {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-top: 2px;
+    }
+
+    /* Draw Date Ribbon */
+    .header-ribbon {
+      background: var(--govt-green);
+      color: #ffffff;
+      text-align: center;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    .header-ribbon span {
+      background: var(--accent-red);
+      color: #ffffff;
+      padding: 2px 9px;
+      border-radius: 4px;
+      margin-left: 4px;
+    }
+
+    /* Urgency Banner */
+    .urgency-banner {
+      background: #ecfdf5;
+      border-bottom: 1px solid #a7f3d0;
+      color: #065f46;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* Quota Remaining Bar */
+    .tickets-left-bar {
+      background: #ffffff;
+      margin: 10px 12px 0;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .tickets-left-text {
+      font-size: 13px;
+      font-weight: 800;
+      color: #991b1b;
+      text-align: center;
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #fee2e2;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 78%;
+      background: linear-gradient(90deg, #dc2626, #f59e0b);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    /* Trust Strip - Exact 2x2 Grid Ratio */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      padding: 10px 12px 4px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .trust-item {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #1f2937;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-align: center;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+
+    /* Section Title */
+    .section-title {
+      text-align: center;
+      padding: 14px 12px 10px;
+    }
+
+    .section-title h2 {
+      font-size: 20px;
+      font-weight: 900;
+      color: #111827;
+      line-height: 1.25;
+    }
+
+    .section-title h2 span {
+      background: #fee2e2;
+      color: #b91c1c;
+      padding: 1px 7px;
+      border-radius: 6px;
+    }
+
+    .section-title p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 5px;
+      font-weight: 600;
+    }
+
+    /* Booking Counter Box */
+    .ticket-section-wrap {
+      padding: 0 12px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .ticket-section-box {
+      background: #ffffff;
+      border: 2px solid var(--govt-green);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(20, 83, 45, 0.08);
+    }
+
+    .ticket-section-header {
+      background: var(--govt-green);
+      color: #ffffff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ticket-section-header h3 {
+      font-size: 14px;
+      font-weight: 800;
+      flex: 1;
+      letter-spacing: 0.2px;
+    }
+
+    #sel-count-top {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    /* Live Ticker Banner */
+    .live-ticker-banner {
+      background: #f9fafb;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .live-ticker-content {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .live-user-info {
+      font-size: 13px;
+      font-weight: 700;
+      color: #111827;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    /* Halkay Red Button with Red Text for City/District (e.g. Kasargod) */
+    .location-tag {
+      background: #fee2e2;
+      color: #b91c1c;
+      border: 1px solid #fecaca;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .live-booked-details {
+      font-size: 12px;
+      color: #374151;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .paid-badge {
+      background: #dcfce7;
+      color: #166534;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-weight: 800;
+      font-size: 11.5px;
+    }
+
+    .live-badge-govt {
+      background: var(--accent-red);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 900;
+      padding: 5px 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+
+    .live-dot-indicator {
+      width: 7px;
+      height: 7px;
+      background: #ffffff;
+      border-radius: 50%;
+      animation: pulseDot 1.2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+
+    /* Quick Select Bar */
+    .quick-select-bar {
+      padding: 10px 12px;
+      background: #ffffff;
+      border-bottom: 1px solid #f1f5f9;
+    }
+
+    .quick-select-title {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+
+    .quick-btns {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .q-btn {
+      background: var(--govt-green-mid);
+      color: #ffffff;
+      border: none;
+      border-radius: 7px;
+      padding: 8px 6px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .q-btn:hover {
+      background: var(--govt-green);
+    }
+
+    .q-btn.reset {
+      background: #4b5563;
+    }
+
+    /* Ticket List Scroll */
+    .ticket-list-scroll {
+      max-height: 410px;
+      overflow-y: auto;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #ffffff;
+    }
+
+    .ticket-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 12px;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 10px;
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .ticket-row:hover {
+      border-color: #86efac;
+      background: #f9fffb;
+    }
+
+    .ticket-row.selected {
+      background: #ecfdf5;
+      border-color: var(--govt-green);
+      box-shadow: 0 2px 8px rgba(20, 83, 45, 0.1);
+    }
+
+    .ticket-checkbox {
+      width: 22px;
+      height: 22px;
+      border: 2px solid #cbd5e1;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      transition: 0.15s;
+      flex-shrink: 0;
+    }
+
+    .ticket-checkbox svg {
+      width: 12px;
+      height: 10px;
+      opacity: 0;
+      transition: 0.15s;
+    }
+
+    .ticket-row.selected .ticket-checkbox {
+      background: var(--govt-green);
+      border-color: var(--govt-green);
+    }
+
+    .ticket-row.selected .ticket-checkbox svg {
+      opacity: 1;
+    }
+
+    .ticket-row-num {
+      flex: 1;
+      margin-left: 12px;
+      font-size: 15px;
+      font-weight: 800;
+      color: #111827;
+      letter-spacing: 0.4px;
+    }
+
+    .ticket-row-price {
+      font-size: 14px;
+      font-weight: 800;
+      color: #15803d;
+    }
+
+    /* Payment Gateways Strip */
+    .trust-payment-card {
+      padding: 14px 12px;
+      border-top: 1px solid #e5e7eb;
+      background: #fafafa;
+      text-align: center;
+    }
+
+    .payment-icons-title {
+      font-size: 11px;
+      font-weight: 800;
+      color: #4b5563;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    .payment-apps-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .upi-app-badge {
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 6px 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .upi-app-badge img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+
+    /* Footer */
+    .govt-footer-box {
+      text-align: center;
+      padding: 22px 16px 14px;
+      font-size: 12px;
+      color: #4b5563;
+      line-height: 1.5;
+    }
+
+    /* Bottom Fixed Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-top: 1px solid #e5e7eb;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.08);
+      z-index: 90;
+    }
+
+    .selection-count {
+      font-size: 11px;
+      font-weight: 800;
+      color: #4b5563;
+    }
+
+    .selection-amount {
+      font-size: 20px;
+      font-weight: 900;
+      color: #111827;
+    }
+
+    .reserve-btn {
+      background: var(--govt-green-mid);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(27, 67, 50, 0.25);
+    }
+
+    .reserve-btn:hover {
+      background: var(--govt-green);
+    }
+
+    /* Floating WhatsApp Button */
+    .float-wa {
+      position: fixed;
+      right: 14px;
+      bottom: 76px;
+      width: 50px;
+      height: 50px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+      z-index: 95;
+    }
+
+    .float-wa svg {
+      width: 26px;
+      height: 26px;
+      fill: #ffffff;
+    }
+
+    /* Modal Overlay & Checkout Card */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 200;
+    }
+
+    .modal-overlay.show {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 430px;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+      animation: popUp 0.2s ease;
+    }
+
+    @keyframes popUp {
+      from { transform: scale(0.95); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-top-banner {
+      background: var(--govt-green-mid);
+      color: #ffffff;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .reserved-badge-red {
+      display: inline-block;
+      background: var(--accent-red);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 5px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .last-step-title {
+      font-size: 17px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+    }
+
+    .close-modal-cross {
+      background: rgba(255, 255, 255, 0.16);
+      border: none;
+      color: #ffffff;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-content {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .official-voucher-box {
+      border: 1px solid #d1d5db;
+      border-radius: 12px;
+      padding: 10px;
+      background: #f9fafb;
+    }
+
+    .voucher-header-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .payment-pending-badge {
+      background: #fef3c7;
+      color: #92400e;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 10.5px;
+    }
+
+    .modal-tickets-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .reserved-chip {
+      background: #dcfce7;
+      color: #14532d;
+      border: 1px solid #86efac;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 7px;
+    }
+
+    .timer-box {
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      color: #14532d;
+      padding: 9px 12px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .timer-highlight {
+      background: #ffffff;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 900;
+      color: #b91c1c;
+    }
+
+    .total-payable-box {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .payable-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: #6b7280;
+    }
+
+    .payable-amount {
+      font-size: 22px;
+      font-weight: 900;
+      color: #111827;
+    }
+
+    .modal-payment-gateway-box {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px;
+    }
+
+    .modal-gw-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #374151;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .modal-gw-options {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .modal-gw-option {
+      border: 1.5px solid #e5e7eb;
+      border-radius: 9px;
+      padding: 8px 4px;
+      text-align: center;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      background: #ffffff;
+    }
+
+    .modal-gw-option.active {
+      border-color: var(--govt-green);
+      background: #ecfdf5;
+      color: var(--govt-green-dark);
+    }
+
+    .modal-gw-option img {
+      width: 22px;
+      height: 22px;
+      object-fit: contain;
+    }
+
+    .modal-gw-option svg {
+      width: 22px;
+      height: 22px;
+      fill: #25d366;
+    }
+
+    .confirm-wa-btn {
+      width: 100%;
+      background: var(--govt-green-mid);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 13px;
+      font-size: 13.5px;
+      font-weight: 900;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+    }
+
+    .confirm-wa-btn:hover {
+      background: var(--govt-green);
+    }
+
+    .secure-trust-footer {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: #6b7280;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Govt Top Bar -->
+  <div class="govt-top-bar">
+    <div class="top-bar-left"><span>🌐 English (Official)</span></div>
+    <div class="top-bar-right">
+      <span style="font-weight: 500;">Skip to main content</span>
+      <a href="#ticketTitleHead" class="icon-btn" title="Education">🎓</a>
+      <a href="#ticketTitleHead" class="icon-btn" title="Language">🌐</a>
+      <a href="#ticketTitleHead" class="icon-btn" title="Helpline">📞</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="menu-icon" onclick="document.getElementById('ticketTitleHead').scrollIntoView({ behavior: 'smooth' });">
+      <span></span><span></span><span></span>
+    </div>
+
+    <svg class="govt-emblem-img" viewBox="0 0 100 100">
+      <path d="M20 70 C 20 40, 50 30, 50 15 C 50 30, 80 40, 80 70 Z" fill="none" stroke="#1b4332" stroke-width="3.5"></path>
+      <circle cx="50" cy="45" r="12" fill="none" stroke="#1b4332" stroke-width="3.5"></circle>
+      <path d="M 30 75 L 70 75" stroke="#1b4332" stroke-width="3.5"></path>
+      <text x="50" y="90" font-size="9.5" text-anchor="middle" fill="#1b4332" font-weight="bold">KERALA</text>
+    </svg>
+
+    <div class="header-brand-text">
+      <h1 class="site-title">Kerala Mega Jackpot</h1>
+      <p class="site-subtitle">Government of Kerala – Official Portal</p>
+    </div>
+  </header>
+
+  <!-- Draw Date Ribbon -->
+  <div class="header-ribbon">
+    🟢 TODAY'S DRAW DATE: <span id="drawDateBanner">05 December 2026</span>
+  </div>
+
+  <!-- Urgency Banner -->
+  <div class="urgency-banner">
+    ⚡ OFFICIAL NOTICE: Minimum 3 tickets booking required per quota slot. Select 3 or more tickets below to proceed easily!
+  </div>
+
+  <!-- Tickets Left Bar (Starts at 782 on first visit) -->
+  <div class="tickets-left-bar">
+    <div class="tickets-left-text">🔥 Only <span id="tickets-left-num">782</span> Official Quota Tickets Remaining!</div>
+    <div class="progress-track">
+      <div class="progress-fill" id="quotaProgressFill"></div>
+    </div>
+  </div>
+
+  <!-- Trust Strip (Exact 2x2 Ratio) -->
+  <div class="trust-strip">
+    <div class="trust-item"><span>🔒</span> 256-Bit SSL Secure</div>
+    <div class="trust-item"><span>✅</span> Govt Verified Portal</div>
+    <div class="trust-item"><span>⚡</span> Instant Reservation</div>
+    <div class="trust-item"><span>💬</span> WhatsApp Direct Pay</div>
+  </div>
+
+  <!-- Section Title -->
+  <div class="section-title" id="ticketTitleHead">
+    <h2>Select Min 3 Tickets For <span>Kerala Mega Jackpot</span></h2>
+    <p>Draw Date: <b id="drawDateSub">05 December 2026</b> · Minimum 3 Tickets Required · Price ₹40/ticket</p>
+  </div>
+
+  <!-- Booking Counter -->
+  <div class="ticket-section-wrap" id="ticketSection">
+    <div class="ticket-section-box">
+      <div class="ticket-section-header">
+        <span>🎫</span>
+        <h3>Kerala Lottery Booking Counter</h3>
+        <small id="sel-count-top">0 selected</small>
+      </div>
+
+      <!-- Live Ticker Banner -->
+      <div class="live-ticker-banner">
+        <div class="live-ticker-content">
+          <div class="live-user-info">
+            👤 <span id="liveUserName">Sunil</span> from <span class="location-tag" id="liveUserDist">Kasargod</span>
+          </div>
+          <div class="live-booked-details">
+            <span>🎟️ <b id="liveUserCount" style="color:#d90429;">6</b> Tickets Booked</span>
+            <span>•</span>
+            <span class="paid-badge">Paid ₹<b id="liveUserPaid">240</b></span>
+          </div>
+        </div>
+        <div class="live-badge-govt">
+          <span class="live-dot-indicator"></span>
+          <span>LIVE</span>
+        </div>
+      </div>
+
+      <!-- Quick Select Bar -->
+      <div class="quick-select-bar">
+        <span class="quick-select-title">⚡ Quick Select Quota (Min 3 Tickets):</span>
+        <div class="quick-btns">
+          <button type="button" class="q-btn" onclick="quickSelect(5)">5 Tickets</button>
+          <button type="button" class="q-btn" onclick="quickSelect(10)">10 Tickets</button>
+          <button type="button" class="q-btn" onclick="quickSelect(15)">15 Tickets</button>
+          <button type="button" class="q-btn reset" onclick="clearAllSelect()">Clear</button>
+        </div>
+      </div>
+
+      <!-- Ticket List (999 Random KL + 6-Digit Tickets) -->
+      <div class="ticket-list-scroll" id="ticketGrid"></div>
+
+      <!-- Payment Gateways Strip -->
+      <div class="trust-payment-card">
+        <div class="payment-icons-title">🔒 Verified Instant UPI &amp; WhatsApp Payment Gateways</div>
+        <div class="payment-apps-grid">
+          <div class="upi-app-badge">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="GPay">
+            <span>Google Pay</span>
+          </div>
+          <div class="upi-app-badge">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/PhonePe_Logo.svg" alt="PhonePe">
+            <span>PhonePe</span>
+          </div>
+          <div class="upi-app-badge">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Paytm_Logo_%28standalone%29.svg" alt="Paytm">
+            <span>Paytm UPI</span>
+          </div>
+          <div class="upi-app-badge">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+            <span>WhatsApp Pay</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="govt-footer-box">
+    <p class="govt-footer-text">
+      Website Content owned and maintained by<br>
+      <b>Department of State Lotteries, Govt. of Kerala.</b><br><br>
+      <b>2026 © Developed &amp; owned by Directorate of Kerala State Lotteries , Government of Kerala</b>
+    </p>
+  </footer>
+
+  <!-- Bottom Fixed Bar -->
+  <div class="bottom-bar">
+    <div class="selection-info">
+      <div class="selection-count" id="sel-count">0 TICKETS SELECTED (MIN 1)</div>
+      <div class="selection-amount" id="sel-amount">₹0</div>
+    </div>
+    <button type="button" class="reserve-btn" id="bookBtn" onclick="openCheckoutModal()">
+      👉 BOOK ON WHATSAPP
+    </button>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="float-wa" href="javascript:void(0)" id="floatWaBtn" onclick="openCheckoutModal()" title="Book on WhatsApp">
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+    </svg>
+  </a>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="reserveModal" onclick="handleOverlayClick(event)">
+    <div class="modal-card">
+      <div class="modal-top-banner">
+        <div class="modal-title-group">
+          <div class="reserved-badge-red">🔥 Fast Checkout</div>
+          <h3 class="last-step-title">COMPLETE PAYMENT</h3>
+        </div>
+        <button type="button" class="close-modal-cross" onclick="closeModal(event)" title="Close">×</button>
+      </div>
+
+      <div class="modal-content">
+        <div class="official-voucher-box">
+          <div class="voucher-header-strip">
+            <span class="modal-ready-sub">✅ Reserved Slots</span>
+            <span class="payment-pending-badge">⏳ PAYMENT PENDING</span>
+          </div>
+          <div class="modal-tickets-box" id="modalTicketsContainer"></div>
+        </div>
+
+        <div class="timer-box">
+          <span>⏰ SLOT EXPIRES IN:</span>
+          <span class="timer-highlight" id="reservationTimer">05:00</span>
+        </div>
+
+        <div class="total-payable-box">
+          <div>
+            <div class="payable-label">TOTAL PAYABLE</div>
+            <div style="font-size:11px; color:#555; font-weight:bold;" id="modalTicketCountSub">0 Tickets Selected</div>
+          </div>
+          <div class="payable-amount" id="modalAmount">₹0</div>
+        </div>
+
+        <div class="modal-payment-gateway-box">
+          <div class="modal-gw-title">👇 Tap App &amp; Pay on WhatsApp</div>
+          <div class="modal-gw-options">
+            <div class="modal-gw-option" data-mode="GPay" onclick="selectGateway('GPay', this)">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Google_Pay_Logo.svg" alt="GPay">
+              <span>GPay</span>
+            </div>
+            <div class="modal-gw-option active" data-mode="PhonePe" onclick="selectGateway('PhonePe', this)">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/7/71/PhonePe_Logo.svg" alt="PhonePe">
+              <span>PhonePe</span>
+            </div>
+            <div class="modal-gw-option" data-mode="Paytm" onclick="selectGateway('Paytm', this)">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Paytm_Logo_%28standalone%29.svg" alt="Paytm">
+              <span>Paytm</span>
+            </div>
+            <div class="modal-gw-option" data-mode="WhatsApp" onclick="selectGateway('WhatsApp', this)">
+              <svg viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+              </svg>
+              <span>WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="confirm-wa-btn" onclick="openWhatsApp()">
+          💬 PROCEED TO WHATSAPP PAY
+        </button>
+
+        <div class="secure-trust-footer">
+          <span>🔒 100% Secure Transaction · Instant Ticket Allocation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ==========================================
+    // CONFIGURATION
+    // ==========================================
+    const WHATSAPP_NUMBER = "447882748595"; // +447882748595
+    const PRICE_PER_TICKET = 40;
+    const MIN_TICKETS_REQUIRED = 1;
+    const TOTAL_RANDOM_TICKETS = 999; // 999 random tickets
+    const INITIAL_REMAINING_QUOTA = 782; // Starts at 782 on first visit
+    const TICKET_PREFIX = "KL";
+
+    // Automatic Daily Draw Date in India Standard Time (IST / Asia/Kolkata)
+    function getTodayDrawDate() {
+      const formatter = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Asia/Kolkata",
+        day: "2-digit",
+        month: "long",
+        year: "numeric"
+      });
+      return formatter.format(new Date());
+    }
+
+    const DRAW_DATE_TEXT = getTodayDrawDate();
+
+    // Generate 999 random KL + 6-digit ticket numbers (e.g., KL872682, KL689020)
+    function generateRandomTickets(count = 999) {
+      const set = new Set();
+      while (set.size < count) {
+        const sixDigit = Math.floor(100000 + Math.random() * 900000);
+        set.add(`${TICKET_PREFIX}${sixDigit}`);
+      }
+      return Array.from(set);
+    }
+
+    const ticketNumbers = generateRandomTickets(TOTAL_RANDOM_TICKETS);
+    let selectedSet = new Set();
+    let activeGateway = "PhonePe";
+    let timerInterval = null;
+    let remainingSeconds = 300; // 5 minutes (05:00)
+
+    const liveUsers = [
+      { name: "Sunil", place: "Kasargod" },
+      { name: "Anil", place: "Kottayam" },
+      { name: "Thala", place: "Kochi" },
+      { name: "Mohanan", place: "Thrissur" },
+      { name: "Vishnu", place: "Kozhikode" },
+      { name: "Deepak", place: "Kannur" }
+    ];
+
+    let quotaRemaining = INITIAL_REMAINING_QUOTA;
+
+    function initApp() {
+      document.getElementById("drawDateBanner").textContent = DRAW_DATE_TEXT;
+      document.getElementById("drawDateSub").textContent = DRAW_DATE_TEXT;
+      document.getElementById("tickets-left-num").textContent = quotaRemaining;
+
+      const initialPct = Math.max(5, Math.min(100, Math.round((quotaRemaining / INITIAL_REMAINING_QUOTA) * 100)));
+      document.getElementById("quotaProgressFill").style.width = `${initialPct}%`;
+
+      const grid = document.getElementById("ticketGrid");
+      grid.innerHTML = ticketNumbers
+        .map(
+          (code) => `
+          <div class="ticket-row" data-ticket="${code}" id="t-row-${code}" onclick="toggleTicket('${code}')">
+            <div class="ticket-checkbox">
+              <svg viewBox="0 0 12 10">
+                <polyline points="1,5 4,8.5 11,1" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+            <div class="ticket-row-num">${code}</div>
+            <div class="ticket-row-price">₹${PRICE_PER_TICKET}</div>
+          </div>
+        `
+        )
+        .join("");
+
+      updateSelectionUI();
+      startLiveTicker();
+    }
+
+    function toggleTicket(code) {
+      if (selectedSet.has(code)) {
+        selectedSet.delete(code);
+      } else {
+        selectedSet.add(code);
+      }
+      updateSelectionUI();
+    }
+
+    function quickSelect(count) {
+      selectedSet.clear();
+      const shuffled = [...ticketNumbers].sort(() => 0.5 - Math.random());
+      for (let i = 0; i < Math.min(count, shuffled.length); i++) {
+        selectedSet.add(shuffled[i]);
+      }
+      updateSelectionUI();
+    }
+
+    function clearAllSelect() {
+      selectedSet.clear();
+      updateSelectionUI();
+    }
+
+    function updateSelectionUI() {
+      ticketNumbers.forEach((code) => {
+        const row = document.getElementById(`t-row-${code}`);
+        if (row) {
+          row.classList.toggle("selected", selectedSet.has(code));
+        }
+      });
+
+      const count = selectedSet.size;
+      const total = count * PRICE_PER_TICKET;
+
+      document.getElementById("sel-count-top").textContent = `${count} selected`;
+      document.getElementById("sel-count").textContent = `${count} TICKETS SELECTED (MIN ${MIN_TICKETS_REQUIRED})`;
+      document.getElementById("sel-amount").textContent = `₹${total}`;
+    }
+
+    function startLiveTicker() {
+      let firstRun = true;
+
+      function tick() {
+        const user = firstRun
+          ? liveUsers[0]
+          : liveUsers[Math.floor(Math.random() * liveUsers.length)];
+
+        const boughtCount = firstRun ? 6 : Math.floor(Math.random() * 8) + 3;
+        const paidAmt = boughtCount * PRICE_PER_TICKET;
+
+        if (!firstRun) {
+          quotaRemaining -= boughtCount;
+          if (quotaRemaining < 15) {
+            quotaRemaining = INITIAL_REMAINING_QUOTA;
+          }
+        }
+        firstRun = false;
+
+        document.getElementById("liveUserName").textContent = user.name;
+        document.getElementById("liveUserDist").textContent = user.place;
+        document.getElementById("liveUserCount").textContent = boughtCount;
+        document.getElementById("liveUserPaid").textContent = paidAmt;
+        document.getElementById("tickets-left-num").textContent = quotaRemaining;
+
+        const pct = Math.max(5, Math.min(100, Math.round((quotaRemaining / INITIAL_REMAINING_QUOTA) * 100)));
+        document.getElementById("quotaProgressFill").style.width = `${pct}%`;
+      }
+
+      tick();
+      setInterval(tick, 3200);
+    }
+
+    function openCheckoutModal() {
+      if (selectedSet.size < MIN_TICKETS_REQUIRED) {
+        alert(`⚠️ Minimum ${MIN_TICKETS_REQUIRED} tickets must be selected to proceed!`);
+        return;
+      }
+
+      const list = Array.from(selectedSet);
+      const count = list.length;
+      const total = count * PRICE_PER_TICKET;
+
+      document.getElementById("modalTicketsContainer").innerHTML = list
+        .map((code) => `<span class="reserved-chip">${code}</span>`)
+        .join("");
+
+      document.getElementById("modalTicketCountSub").textContent =
+        `${count} ${count === 1 ? "Ticket" : "Tickets"} Selected`;
+      document.getElementById("modalAmount").textContent = `₹${total}`;
+
+      remainingSeconds = 300;
+      updateTimerDisplay();
+      if (timerInterval) clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          remainingSeconds = 300;
+        }
+        updateTimerDisplay();
+      }, 1000);
+
+      document.getElementById("reserveModal").classList.add("show");
+    }
+
+    function updateTimerDisplay() {
+      const mins = String(Math.floor(remainingSeconds / 60)).padStart(2, "0");
+      const secs = String(remainingSeconds % 60).padStart(2, "0");
+      document.getElementById("reservationTimer").textContent = `${mins}:${secs}`;
+    }
+
+    function closeModal(event) {
+      if (event) event.stopPropagation();
+      document.getElementById("reserveModal").classList.remove("show");
+      if (timerInterval) clearInterval(timerInterval);
+    }
+
+    function handleOverlayClick(event) {
+      if (event.target.id === "reserveModal") {
+        closeModal();
+      }
+    }
+
+    function selectGateway(mode, element) {
+      activeGateway = mode;
+      document.querySelectorAll(".modal-gw-option").forEach((el) => el.classList.remove("active"));
+      if (element) element.classList.add("active");
+    }
+
+    function openWhatsApp() {
+      const list = Array.from(selectedSet);
+      const count = list.length;
+      const total = count * PRICE_PER_TICKET;
+      const ticketWord = count === 1 ? "ticket" : "tickets";
+      const ticketsBlock = list.join("\n");
+
+      const message =
+        `Hello, I want to confirm my Kerala Mega Jackpot tickets.\n\n` +
+        `Draw Date: ${DRAW_DATE_TEXT}\n` +
+        `Mode: Selected ${activeGateway}\n\n` +
+        `Selected Tickets:\n` +
+        `${ticketsBlock}\n\n` +
+        `Total Payable: ₹${total} (${count} ${ticketWord})\n\n` +
+        `Ready to complete payment via ${activeGateway} now !\n` +
+        `Please Confirm my booking 🙏`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
